@@ -1,7 +1,3 @@
-## The source code has been made available.
-
-------
-
 ## Requirements
 
 - python==3.10.14
@@ -37,5 +33,3 @@ We compare our proposed HCFMVC with 11 state-of-the-art multi-view clustering me
 - MVCAN: [Investigating and mitigating the side effects of noisy views for self-supervised clustering algorithms in practical multi-view scenarios](https://github.com/SubmissionsIn/MVCAN)
 - SCMVC: [Self-weighted contrastive fusion for deep multi-view clustering](https://github.com/SongwuJob/SCMVC)
 - DDMVC: [Deep multi-view clustering with diverse and discriminative feature learning](https://github.com/xujunpeng832/DDMVC)
-
-------
